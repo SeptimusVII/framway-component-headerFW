@@ -195,9 +195,10 @@ module.exports = function(){
 
 
             // DEBUG
-            header.el.classList.add('is-reduce');
-            header.navToggler.trigger('click');
-            window.header = header;
+            // header.el.classList.add('is-reduce');
+            // header.navToggler.trigger('click');
+            // window.header = header;
+            
             header.log('onCreate end','',true)
         }
 
