@@ -244,6 +244,7 @@ module.exports = function(){
 
         navInlineSubmenuChecker(){
             this.log('navInlineSubmenuChecker');
+            let header = this;
             let headerOffsetRight = header.wrapper.getBoundingClientRect().right;
             header.navInline.querySelectorAll('li ul').forEach((submenu)=>{
                 submenu.classList.remove('offset-right');
